@@ -1,3 +1,2 @@
-Welcome to the All-the-Incrementals wiki!
+Welcome to the Spiritkeeper wiki!
 
-[EventBus Signals](EventBus-Signals)
